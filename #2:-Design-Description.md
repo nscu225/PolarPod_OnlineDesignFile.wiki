@@ -4,24 +4,34 @@ Engineering drawings, code, and assembly instructions are complete and correct
 ## List of Materials:
 |Part|Supplier|Stock#|Quantity|Price/Unit|Link|
 |----------|----------|----------|----------|----------|----------|
-|Power Supply|Automation Direct|PM-0124-020-0|1|67.00|[Power Supply 16](https://www.mcmaster.com/PM-0124-020-0/)|
-|SOLO Main Output|Automation Direct|SLM1-C|2|79.00|[SOLO Main Output](https://www.mcmaster.com/SLM1-C/)|
-|SOLO Extension|Automation Direct|SLM2-C|8.00|79.00|[SOLO Extension](https://www.mcmaster.com/SLM2-C/)|
+|Power Supply|Automation Direct|PM-0124-020-0|1|67.00|[Power Supply](https://www.automationdirect.com/adc/shopping/catalog/power_products_(electrical)/dc_power_supplies/din_rail_mount/pm-0124-020-0?_gl=1*1nntpxc*_up*MQ..&gclid=CjwKCAiAt4C-BhBcEiwA8Kp0CdDYFVvDk1a2Dp5L3zeUoMkAsjrK5KlouYSRsZ1z-Jl69fTadWDV5BoCrl0QAvD_BwE)|
+|SOLO Main Output|Automation Direct|SLM1-C|2|79.00|[SOLO Main Output](https://www.automationdirect.com/adc/shopping/catalog/process_control_-a-_measurement/temperature_-z-_process_controllers/modular_temperature_controllers/slm1-c?_gl=1*1xu4uqr*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAt4C-BhBcEiwA8Kp0CROmAao-QeeXe9h7frPoYcLMFBaK7q8kQ-7UnANP7JwRbVQ8-L_ZxRoCWSsQAvD_BwE#docsanchor)|
+|SOLO Extension|Automation Direct|SLM2-C|8|79.00|[SOLO Extension](https://www.automationdirect.com/adc/shopping/catalog/process_control_-a-_measurement/temperature_-z-_process_controllers/modular_temperature_controllers/slm2-c?_gl=1*v529us*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAt4C-BhBcEiwA8Kp0CdDYFVvDk1a2Dp5L3zeUoMkAsjrK5KlouYSRsZ1z-Jl69fTadWDV5BoCrl0QAvD_BwE)|
 |Power Bus (2 Pack)|Amazon|N\A|1|8.99|[Power Bus](https://www.amazon.com/Terminal-Circuits-200v-450v-Terminals-Connectors/dp/B09VSYWFFM/ref=asc_df_B09VSYWFFM?mcid=8a98bfa28e853e8ebda46f6114cc02c1&hvocijid=17228652532290554718-B09VSYWFFM-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=730434204848&hvpos=&hvnetw=g&hvrand=17228652532290554718&hvpone=&hvptwo=&hvqmt=&hvdev=m&hvdvcmdl=&hvlocint=&hvlocphy=9014318&hvtargid=pla-2281435179738&th=1)|
 |Themocouples|Mcmaster Carr|9251T96|10|27.54|[Themocouples](https://www.mcmaster.com/9251T96/)|
-|Cable|Amazon|N\A|1|35.99|[Cable](https://www.mcmaster.com/nan/)|
+|Cable|Amazon|N\A|1|35.99|[Cable](https://www.amazon.com/Syston-Cable-Technology-Conductors-Resistant/dp/B0C7HLKLK4/ref=sr_1_10?crid=28UTS7L8Y6P6T&dib=eyJ2IjoiMSJ9.eV1SIEyZg8ZCvJWkIyD854MaFc4P58Q1HAu93ug5jXnFIRT2obcElLiJu4wl62WQzdn8QiCga2Mj1i9PbpVFxiGPtIzrJz7Nh0j5pjwvDeBcusJttMKyYs9gi2wGhd0P82M7D0jjzCDYTXiyAwXnG558LaMuDoJmUqKlhPWoGymyzHnAX7CjVt7ZwT3g9FSL-eidg4x25KEhi9ju7FYMxVN7J61jB-gpoaijahyaBNJc3wysRxJblmbySEIzkbwYmRcZXbn5o00_YVyerWOdlnh4zON9pNaXcLjjYHD6g-MYX8llrhSSHwgN1v8zhPK13BQ7bOIwYC2EWaPShyl9cLx5gLtRgZjCFOY7Lq49SA0.U96VOiyXQLLP24EmQJ2DxuI1kpcymgQ2JDUE868iaxs&dib_tag=se&keywords=18%2Bawg%2B3&qid=1741367453&s=industrial&sprefix=18%2Bawg3%2Cindustrial%2C146&sr=1-10&th=1)|
 |Heaters|McMaster Carr|35765K276|10|77.85|[Heaters](https://www.mcmaster.com/35765K242/)|
-|Aluminum Tube|Mcmaster Carr|8978K263|1|38.47|[Aluminum Tube](https://www.mcmaster.com/8978K263/)|
-|Aluminum Sheet|Mcmaster Carr|89015K11|3|9.90|[Aluminum Sheet](https://www.mcmaster.com/89015K11/)|
-|Foam Insulation Tubes|Mcmaster Carr|54325K119|2|9.82|[Foam Insulation Tubes](https://www.mcmaster.com/54325K119/)|
-|Foam Sheet|Mcmaster Carr|9334K33|2|9.1|[Foam Sheet](https://www.mcmaster.com/9334K33/)|
-|Rails|DigiKey|2511120/1M|1|4.62|[Rails](https://www.mcmaster.com/2511120/1M/)|
+|Aluminum Tube|Mcmaster Carr|8978K263|1|38.47|[Aluminum Tube](https://www.mcmaster.com/catalog/131/189/8978K895)|
+|Aluminum Sheet|Mcmaster Carr|89015K11|3|9.90|[Aluminum Sheet](https://www.mcmaster.com/catalog/131/4219/89015K11)|
+|Foam Insulation Tubes|Mcmaster Carr|54325K119|2|9.82|[Foam Insulation Tubes](https://www.mcmaster.com/catalog/131/4058/54325K119)|
+|Foam Sheet|Mcmaster Carr|9334K33|2|9.10|[Foam Sheet](https://www.mcmaster.com/catalog/131/4107/9334K33)|
+|Rails|DigiKey|2511120/1M|1|4.62|[Rails](https://www.digikey.com/en/products/detail/altech-corporation/2511120-1M/8546913)|
 |Metallic Peg Board|Home Depot|N\A|1|52.02|[Metallic Peg Board](https://www.homedepot.com/p/Wall-Control-32-in-x-32-in-Overall-Size-Black-Metal-Pegboard-Pack-with-Two-32-in-x-16-in-Pegboards-30P3232BK/202477812)|
+|USB to RS485 Converter|Amazon|N\A|1|15.35|[USB Converter](https://www.amazon.com/Industrial-USB-RS485-Converter-Communication/dp/B081MB6PN2/ref=asc_df_B081MB6PN2?mcid=05d7b8ba67423131a8db5ab78863a726&hvocijid=9230270234283171251-B081MB6PN2-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=721245378154&hvpos=&hvnetw=g&hvrand=9230270234283171251&hvpone=&hvptwo=&hvqmt=&hvdev=m&hvdvcmdl=&hvlocint=&hvlocphy=9014318&hvtargid=pla-2281435181258&psc=1)
 
-
+*Note: There was already a freezer and computer in the lab
 
 ## Assembly Instructions:
-
+- cut aluminum sheets in 20 2 inch diameter circles
+- cut aluminum tubing into 10 3.5 inch long pieces
+- cut foam sheet into 20 2.75 inch diameter circles
+- cut foam tubing into 10 3.5 inch long pieces
+- glue the 10 aluminum circles onto one side of the aluminum tube pieces (this will be the bottom)
+- glue 10 aluminum circles onto the foam circles (to make the tops) and the other 10 onto the bottom of the tubes
+- cut peg boards to fit freezer (we cut them in half)
+- solder and tape heaters to extension wire
+- put all wires into solos
+- 
 
 
 ## Engineering Models and Schematics:
