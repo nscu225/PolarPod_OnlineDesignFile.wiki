@@ -22,6 +22,7 @@ Engineering drawings, code, and assembly instructions are complete and correct
 *Note: There was already a freezer and computer in the lab
 
 ## Assembly Instructions:
+Cutting the Materials :
 - cut aluminum sheets in 20 2 inch diameter circles
 - cut aluminum tubing into 10 3.5 inch long pieces
 - cut foam sheet into 20 2.75 inch diameter circles
