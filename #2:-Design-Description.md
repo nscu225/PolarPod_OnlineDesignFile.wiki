@@ -19,20 +19,29 @@ Engineering drawings, code, and assembly instructions are complete and correct
 |Metallic Peg Board|Home Depot|N\A|1|52.02|[Metallic Peg Board](https://www.homedepot.com/p/Wall-Control-32-in-x-32-in-Overall-Size-Black-Metal-Pegboard-Pack-with-Two-32-in-x-16-in-Pegboards-30P3232BK/202477812)|
 |USB to RS485 Converter|Amazon|N\A|1|15.35|[USB Converter](https://www.amazon.com/Industrial-USB-RS485-Converter-Communication/dp/B081MB6PN2/ref=asc_df_B081MB6PN2?mcid=05d7b8ba67423131a8db5ab78863a726&hvocijid=9230270234283171251-B081MB6PN2-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=721245378154&hvpos=&hvnetw=g&hvrand=9230270234283171251&hvpone=&hvptwo=&hvqmt=&hvdev=m&hvdvcmdl=&hvlocint=&hvlocphy=9014318&hvtargid=pla-2281435181258&psc=1)
 
-*Note: There was already a freezer and computer in the lab
+*Note: There was already a freezer, power cord, and computer in the lab
 
 ## Assembly Instructions:
-Cutting the Materials :
-- cut aluminum sheets in 20 2 inch diameter circles
-- cut aluminum tubing into 10 3.5 inch long pieces
-- cut foam sheet into 20 2.75 inch diameter circles
-- cut foam tubing into 10 3.5 inch long pieces
-- glue the 10 aluminum circles onto one side of the aluminum tube pieces (this will be the bottom)
-- glue 10 aluminum circles onto the foam circles (to make the tops) and the other 10 onto the bottom of the tubes
-- cut peg boards to fit freezer (we cut them in half)
-- solder and tape heaters to extension wire
-- put all wires into solos
-- 
+
+Cutting and Gluing the Materials :
+1. Cut the aluminum sheets into x20 2 inch diameter circles
+2. Cut aluminum tubing into x10 3.5 inch long pieces
+3. Cut foam sheet into x20 2.75 inch diameter circles
+4. Cut foam tubing into x10 3.5 inch long pieces
+5. Glue 10 of the aluminum circles onto one side of the aluminum tube pieces (these will be the bottoms)
+6. Glue the other 10 aluminum circles onto 10 of the foam circles (these will be the tops)
+7. Glue the last 10 foam circles onto the bottom of the tubes
+8. Wrap the heaters around the outside of the aluminum tubes and then the foam tubing. Duct tape together.
+9. Cut the metallic peg boards to fit the freezer (we chose to cut them in half)
+
+Assembling the Electrical Circuit:
+1. Using the white wire from the cable, solder about 4 feet onto each end of the heater wires to ensure they'll reach outside the freezer
+2. Using the red and black wires from the cable, connect each screw in both power busses (see Figure #)
+3. Follow the schematic shown below to connect components to the SOLOS:
+- Connect the thermocouple wires to Inputs 1 and 2
+- Connect one end of the heaters to Input 5 (connect the other end to the black wire power bus (neutral))
+- Connect wire from the red wire power bus (ground) to Input 8
+4. 
 
 
 ## Engineering Models and Schematics:
