@@ -1,4 +1,30 @@
+# Design Description
 Engineering drawings, code, and assembly instructions are complete and correct
+
+## List of Materials:
+|Part|Supplier|Stock#|Quantity|Price/Unit|Link|
+|----------|----------|----------|----------|----------|----------|
+|Power Supply|Automation Direct|PM-0124-020-0|1|67.00|[Power Supply 16](https://www.mcmaster.com/PM-0124-020-0/)|
+|SOLO Main Output|Automation Direct|SLM1-C|2|79.00|[SOLO Main Output](https://www.mcmaster.com/SLM1-C/)|
+|SOLO Extension|Automation Direct|SLM2-C|8.00|79.00|[SOLO Extension](https://www.mcmaster.com/SLM2-C/)|
+|Power Bus (2 Pack)|Amazon|N\A|1|8.99|[Power Bus](https://www.amazon.com/Terminal-Circuits-200v-450v-Terminals-Connectors/dp/B09VSYWFFM/ref=asc_df_B09VSYWFFM?mcid=8a98bfa28e853e8ebda46f6114cc02c1&hvocijid=17228652532290554718-B09VSYWFFM-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=730434204848&hvpos=&hvnetw=g&hvrand=17228652532290554718&hvpone=&hvptwo=&hvqmt=&hvdev=m&hvdvcmdl=&hvlocint=&hvlocphy=9014318&hvtargid=pla-2281435179738&th=1)|
+|Themocouples|Mcmaster Carr|9251T96|10|27.54|[Themocouples](https://www.mcmaster.com/9251T96/)|
+|Cable|Amazon|N\A|1|35.99|[Cable](https://www.mcmaster.com/nan/)|
+|Heaters|McMaster Carr|35765K276|10|77.85|[Heaters](https://www.mcmaster.com/35765K242/)|
+|Aluminum Tube|Mcmaster Carr|8978K263|1|38.47|[Aluminum Tube](https://www.mcmaster.com/8978K263/)|
+|Aluminum Sheet|Mcmaster Carr|89015K11|3|9.90|[Aluminum Sheet](https://www.mcmaster.com/89015K11/)|
+|Foam Insulation Tubes|Mcmaster Carr|54325K119|2|9.82|[Foam Insulation Tubes](https://www.mcmaster.com/54325K119/)|
+|Foam Sheet|Mcmaster Carr|9334K33|2|9.1|[Foam Sheet](https://www.mcmaster.com/9334K33/)|
+|Rails|DigiKey|2511120/1M|1|4.62|[Rails](https://www.mcmaster.com/2511120/1M/)|
+|Metallic Peg Board|Home Depot|N\A|1|52.02|[Metallic Peg Board](https://www.homedepot.com/p/Wall-Control-32-in-x-32-in-Overall-Size-Black-Metal-Pegboard-Pack-with-Two-32-in-x-16-in-Pegboards-30P3232BK/202477812)|
+
+
+
+## Assembly Instructions:
+
+
+
+## Engineering Models and Schematics:
 
 This is a 3D rendered view of our polar pods unit. It features 10 custom made pods on a rectangular metal base. The whole unit is placed on a freezer shelf and set to a temperature determined by the user. 
 
