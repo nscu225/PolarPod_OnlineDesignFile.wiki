@@ -1,0 +1,1 @@
+All test equipment specified (model numbers) and procedures fully described.
