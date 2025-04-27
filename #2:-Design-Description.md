@@ -41,7 +41,9 @@ Assembling the Electrical Circuit:
 - Connect the thermocouple wires to Inputs 1 and 2
 - Connect one end of the heaters to Input 5 (connect the other end to the black wire power bus (neutral))
 - Connect wire from the red wire power bus (ground) to Input 8
-4. 
+4. POWER SOURCE CONNECTIONS
+5. COMPUTER CONNECTIONS
+
 
 
 ## Engineering Models and Schematics:
