@@ -31,7 +31,7 @@ Our tests are set up in a unique way based off the SOLO Configuration software a
 > Graph 9; Polar Pod 9 (SOLO 19)
 
 
-> Graph 10; Polar Pod 10 (SOLO 19)
+> Graph 10; Polar Pod 10 (SOLO 20)
 
 Overall, these results show us how we were able to use the heaters, although they are powerful and heat very quickly, to heat these polar pods in the freezer and maintain a temperature in each polar pod through manual and auto tuning of the PID controller components for each pod. This allowed us to be confident with the systems ability to balance out and arrive at the setpoint temperature, with the heaters and polar pods creating this environment for the buds that Brent Arnoldussen is providing to put in the pods. The output percentage of each pod is ___________________, but overall match the same trends. 
 
