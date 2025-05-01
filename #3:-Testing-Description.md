@@ -1,3 +1,6 @@
 After assembling two polar pods, we began our initial testing in the lab with Dr. Jarro. We had one SOLO SLM1C and one SOLO SLM2C. We connected a heater to the SOLO SLM 1C and tested it in the lab. We made our set point to be 40 C, which was slightly warmer than the temperature in the room. Then, we began assembling the remaining eight polar pods. Once assembled, we connected each polar pod to the software one by one to ensure they were working correctly. We then disconnected all but one of the polar pods to begin tuning the proportional band, integral time, and derivative time. We accomplished this using the autotuning feature on the SOLO Configure software. Next, we began integrating each SOLO Temperature Controller one by one to ensure each unit was stabilizing within 5 minutes of being connected to the software. We repeated this for each of the ten polar pods. Finally, we demonstrated the final model to Dr. Dvorak and consulted with Dr. Arnoldussen on next steps.
 
 *NOTE: A laptop that belongs to the group was used to run the software due to an IT issue with the computer that will remain in Dr. Arnoldussen's lab. 
+
+![image](https://github.com/user-attachments/assets/f3b71c8c-b8d1-41de-a5eb-7f3cff194b35)
+> Picture 1; Interface of SOLO Configure Software
