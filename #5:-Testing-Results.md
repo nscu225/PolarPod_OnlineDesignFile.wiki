@@ -33,5 +33,5 @@ Our tests are set up in a unique way based off the SOLO Configuration software a
 ![image](https://github.com/user-attachments/assets/f8d7838d-7ccd-4dea-b97a-60ff54d6dd06)
 > Graph 10; Polar Pod 22 (SOLO 22)
 
-Overall, these results show us how we were able to use the heaters, although they are powerful and heat very quickly, to heat these polar pods in the freezer and maintain a temperature in each polar pod through manual and auto tuning of the PID controller components for each pod. This allowed us to be confident with the systems ability to balance out and arrive at the setpoint temperature, with the heaters and polar pods creating this environment for the buds that Brent Arnoldussen is providing to put in the pods. 
+Overall, these results show us how we were able to use the heaters, although they are powerful and heat very quickly, to heat these polar pods in the freezer and the SOLO's work to balance and maintain the temperature in each polar pod. This was achieved at the most accurate level through manual and auto tuning of the PID controller components for each pod, really making sure we can rely on each pod staying at the setpoint temperature. This allowed us to be confident with the systems accuracy to arrive and stay at the setpoint temperature, and overall creating a complete and reliable heating system within the polar pods. 
 
